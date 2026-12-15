@@ -1,0 +1,401 @@
+merchant_id,merchant_name,category,state,onboarded_date
+M5000,Arewa Kitchen,Restaurants,Lagos,2025-05-10
+M5001,Golden Supermarket,Groceries,Rivers,2024-04-22
+M5002,Oasis Kitchen,Restaurants,Lagos,2025-06-20
+M5003,Bright Supermarket,Groceries,Lagos,2025-07-09
+M5004,Jollof Electronics,Electronics,Lagos,2025-05-02
+M5005,Unity Clinic,Health,Lagos,2025-06-18
+M5006,Prime Phones,Electronics,Oyo,2024-07-21
+M5007,Eko Stores,Groceries,Kaduna,2024-02-20
+M5008,Zenith Power Vend,Utilities,Lagos,2024-04-04
+M5009,Arewa Kitchen 2,Restaurants,Oyo,2025-02-16
+M5010,Golden Fabrics,Fashion,Lagos,2025-09-27
+M5011,Oasis Mart,Groceries,Lagos,2024-09-27
+M5012,Zenith Fabrics,Fashion,Lagos,2024-10-02
+M5013,Bright Rides,Transport,Lagos,2025-01-03
+M5014,Golden Provisions,Groceries,Lagos,2024-09-26
+M5015,Unity Data Plug,Airtime & Data,Oyo,2024-05-06
+M5016,Oasis Fabrics,Fashion,Rivers,2025-08-31
+M5017,Oasis Fabrics 2,Fashion,Kaduna,2024-06-24
+M5018,Arewa Logistics,Transport,Kano,2024-04-16
+M5019,Zenith Electronics,Electronics,Kano,2024-11-19
+M5020,Mama Recharge Point,Airtime & Data,Kaduna,2023-12-01
+M5021,Zenith Eatery,Restaurants,Lagos,2024-06-09
+M5022,Eko Buka,Restaurants,Rivers,2025-09-24
+M5023,Golden Recharge Point,Airtime & Data,Oyo,2024-03-21
+M5024,Bright Recharge Point,Airtime & Data,Lagos,2024-01-03
+M5025,Golden Water Board,Utilities,Delta,2025-06-27
+M5026,Zenith Grills,Restaurants,Oyo,2024-10-09
+M5027,Prime Kitchen,Restaurants,Oyo,2024-05-20
+M5028,Eko Motors,Transport,Lagos,2025-03-26
+M5029,Mama Fabrics,Fashion,Kaduna,2025-02-23
+M5030,Royal Logistics,Transport,Kano,2024-11-24
+M5031,Eko Phones,Electronics,Enugu,2025-03-09
+M5032,Golden Data Plug,Airtime & Data,Rivers,2025-07-14
+M5033,Golden Power Vend,Utilities,Delta,2024-12-23
+M5034,Golden Motors,Transport,Lagos,2025-10-05
+M5035,Oasis Supermarket,Groceries,Lagos,2024-07-23
+M5036,Prime Logistics,Transport,Kwara,2024-02-11
+M5037,Bright Recharge Point 2,Airtime & Data,Lagos,2024-08-24
+M5038,Naija Electronics,Electronics,Ogun,2025-01-20
+M5039,Delta Supermarket,Groceries,Kwara,2023-12-10
+M5040,Unity Schools,Education,Kaduna,2024-11-04
+M5041,Royal Gadgets,Electronics,Kaduna,2025-05-26
+M5042,Mama College,Education,Delta,2024-02-19
+M5043,Delta Boutique,Fashion,Lagos,2024-09-12
+M5044,Bright Electronics,Electronics,Anambra,2023-12-22
+M5045,Prime Logistics 2,Transport,Kwara,2024-12-04
+M5046,Bright Supermarket 2,Groceries,Lagos,2025-08-12
+M5047,Unity Eatery,Restaurants,Kaduna,2025-07-26
+M5048,Oasis College,Education,Enugu,2025-01-02
+M5049,Royal Eatery,Restaurants,Enugu,2024-06-17
+M5050,Delta Fabrics,Fashion,Enugu,2025-09-11
+M5051,Delta Kitchen,Restaurants,Anambra,2025-07-20
+M5052,Oasis Grills,Restaurants,Lagos,2025-03-06
+M5053,Eko Schools,Education,Abuja (FCT),2025-09-27
+M5054,Grace Motors,Transport,Oyo,2025-01-26
+M5055,Royal Telecom Hub,Airtime & Data,Oyo,2023-11-17
+M5056,Oasis Electronics,Electronics,Anambra,2024-07-28
+M5057,Mama Recharge Point 2,Airtime & Data,Lagos,2025-04-12
+M5058,Jollof Electronics 2,Electronics,Oyo,2025-05-03
+M5059,Bright Recharge Point 3,Airtime & Data,Kano,2024-01-06
+M5060,Oasis Stores,Groceries,Lagos,2025-06-08
+M5061,Jollof Motors,Transport,Edo,2024-01-20
+M5062,Royal Mart,Groceries,Ogun,2024-04-07
+M5063,Bright Logistics,Transport,Rivers,2024-09-17
+M5064,Naija Eatery,Restaurants,Kano,2024-10-16
+M5065,Golden Provisions 2,Groceries,Oyo,2023-12-07
+M5066,Jollof Kitchen,Restaurants,Ogun,2023-12-17
+M5067,Unity Gadgets,Electronics,Abuja (FCT),2025-07-04
+M5068,Jollof Stores,Groceries,Kwara,2023-11-29
+M5069,Prime College,Education,Lagos,2024-05-07
+M5070,Mama Eatery,Restaurants,Kano,2025-07-07
+M5071,Naija Diagnostics,Health,Kwara,2024-09-27
+M5072,Naija Buka,Restaurants,Abuja (FCT),2024-07-04
+M5073,Zenith Phones,Electronics,Lagos,2025-01-10
+M5074,Jollof Stores 2,Groceries,Abuja (FCT),2024-10-10
+M5075,Prime Provisions,Groceries,Edo,2024-11-12
+M5076,Bright Recharge Point 4,Airtime & Data,Lagos,2024-06-21
+M5077,Jollof Phones,Electronics,Anambra,2025-04-12
+M5078,Prime Stores,Groceries,Lagos,2023-12-19
+M5079,Golden Telecom Hub,Airtime & Data,Lagos,2024-06-21
+M5080,Jollof Academy,Education,Lagos,2024-08-01
+M5081,Unity Kitchen,Restaurants,Anambra,2024-02-01
+M5082,Delta Rides,Transport,Lagos,2024-05-14
+M5083,Oasis Cable Services,Utilities,Abuja (FCT),2025-04-27
+M5084,Bright Buka,Restaurants,Lagos,2024-04-18
+M5085,Golden Rides,Transport,Edo,2024-07-12
+M5086,Zenith Electronics 2,Electronics,Oyo,2023-12-21
+M5087,Jollof Diagnostics,Health,Enugu,2024-05-14
+M5088,Jollof Rides,Transport,Kano,2025-01-06
+M5089,Eko Grills,Restaurants,Lagos,2025-03-23
+M5090,Mama Grills,Restaurants,Edo,2024-05-18
+M5091,Oasis Water Board,Utilities,Lagos,2025-06-26
+M5092,Naija Electronics 2,Electronics,Abuja (FCT),2025-06-03
+M5093,Grace Mart,Groceries,Ogun,2024-07-24
+M5094,Oasis Fabrics 3,Fashion,Lagos,2025-08-24
+M5095,Naija Recharge Point,Airtime & Data,Lagos,2025-01-28
+M5096,Oasis Buka,Restaurants,Rivers,2025-10-23
+M5097,Naija Motors,Transport,Lagos,2024-06-06
+M5098,Naija Logistics,Transport,Kano,2024-07-07
+M5099,Zenith Schools,Education,Ogun,2024-05-18
+M5100,Naija Phones,Electronics,Kano,2025-03-06
+M5101,Delta Power Vend,Utilities,Lagos,2023-12-17
+M5102,Naija Telecom Hub,Airtime & Data,Anambra,2024-08-22
+M5103,Unity Couture,Fashion,Abuja (FCT),2024-10-30
+M5104,Delta Clinic,Health,Kano,2024-09-29
+M5105,Zenith Stores,Groceries,Lagos,2025-01-16
+M5106,Oasis Eatery,Restaurants,Lagos,2025-08-02
+M5107,Mama Fabrics 2,Fashion,Abuja (FCT),2024-06-09
+M5108,Grace Power Vend,Utilities,Lagos,2024-08-21
+M5109,Bright Kitchen,Restaurants,Oyo,2024-02-17
+M5110,Eko Stores 2,Groceries,Anambra,2023-12-31
+M5111,Grace Boutique,Fashion,Lagos,2025-01-08
+M5112,Zenith Clinic,Health,Lagos,2023-12-13
+M5113,Grace Couture,Fashion,Kano,2024-11-22
+M5114,Arewa Cable Services,Utilities,Anambra,2025-06-26
+M5115,Arewa Mart,Groceries,Anambra,2024-10-26
+M5116,Mama Telecom Hub,Airtime & Data,Ogun,2024-11-03
+M5117,Delta Gadgets,Electronics,Lagos,2024-11-08
+M5118,Oasis Supermarket 2,Groceries,Anambra,2024-09-19
+M5119,Prime Logistics 3,Transport,Lagos,2024-03-07
+M5120,Delta Provisions,Groceries,Oyo,2023-12-19
+M5121,Arewa Electronics,Electronics,Rivers,2024-03-28
+M5122,Oasis Grills 2,Restaurants,Edo,2025-10-25
+M5123,Royal Fabrics,Fashion,Abuja (FCT),2024-02-19
+M5124,Naija Couture,Fashion,Lagos,2024-01-03
+M5125,Mama Motors,Transport,Oyo,2025-09-25
+M5126,Golden Power Vend 2,Utilities,Lagos,2024-07-23
+M5127,Arewa Water Board,Utilities,Anambra,2024-05-28
+M5128,Prime College 2,Education,Enugu,2025-03-17
+M5129,Bright Logistics 2,Transport,Kwara,2025-09-18
+M5130,Arewa Diagnostics,Health,Kano,2025-05-13
+M5131,Grace Stores,Groceries,Abuja (FCT),2025-03-17
+M5132,Bright Schools,Education,Abuja (FCT),2024-09-11
+M5133,Golden Diagnostics,Health,Anambra,2024-04-15
+M5134,Prime Water Board,Utilities,Oyo,2024-10-13
+M5135,Eko Cable Services,Utilities,Kaduna,2024-11-13
+M5136,Jollof Motors 2,Transport,Abuja (FCT),2023-11-25
+M5137,Bright Grills,Restaurants,Lagos,2024-02-26
+M5138,Unity Buka,Restaurants,Kaduna,2024-02-09
+M5139,Zenith Rides,Transport,Lagos,2024-03-04
+M5140,Jollof Phones 2,Electronics,Lagos,2024-09-06
+M5141,Jollof Motors 3,Transport,Lagos,2023-12-04
+M5142,Oasis Grills 3,Restaurants,Lagos,2025-07-04
+M5143,Delta Fabrics 2,Fashion,Edo,2024-10-06
+M5144,Zenith Phones 2,Electronics,Lagos,2025-10-08
+M5145,Zenith Data Plug,Airtime & Data,Kwara,2024-09-17
+M5146,Bright Telecom Hub,Airtime & Data,Delta,2024-02-17
+M5147,Mama Supermarket,Groceries,Enugu,2025-03-11
+M5148,Golden Logistics,Transport,Ogun,2024-07-20
+M5149,Arewa Buka,Restaurants,Delta,2025-03-02
+M5150,Prime Recharge Point,Airtime & Data,Lagos,2024-08-12
+M5151,Delta Phones,Electronics,Lagos,2025-05-22
+M5152,Grace Stores 2,Groceries,Rivers,2023-11-17
+M5153,Royal Supermarket,Groceries,Lagos,2025-01-02
+M5154,Zenith Couture,Fashion,Lagos,2025-07-04
+M5155,Eko Recharge Point,Airtime & Data,Lagos,2025-07-20
+M5156,Golden Stores,Groceries,Rivers,2025-02-12
+M5157,Grace Clinic,Health,Lagos,2024-06-24
+M5158,Jollof Rides 2,Transport,Oyo,2025-04-10
+M5159,Eko Academy,Education,Abuja (FCT),2025-06-13
+M5160,Prime Boutique,Fashion,Ogun,2025-08-25
+M5161,Oasis Water Board 2,Utilities,Lagos,2024-12-23
+M5162,Royal Rides,Transport,Lagos,2025-03-15
+M5163,Golden Electronics,Electronics,Lagos,2025-06-23
+M5164,Grace Electronics,Electronics,Delta,2025-10-15
+M5165,Golden Recharge Point 2,Airtime & Data,Lagos,2025-06-20
+M5166,Oasis Cable Services 2,Utilities,Rivers,2023-12-27
+M5167,Prime Stores 2,Groceries,Lagos,2024-06-27
+M5168,Zenith Provisions,Groceries,Edo,2025-07-07
+M5169,Naija Recharge Point 2,Airtime & Data,Abuja (FCT),2024-09-10
+M5170,Bright Clinic,Health,Lagos,2025-03-15
+M5171,Bright Stores,Groceries,Oyo,2024-12-15
+M5172,Jollof Gadgets,Electronics,Kano,2025-10-08
+M5173,Mama Clinic,Health,Lagos,2025-03-18
+M5174,Delta Provisions 2,Groceries,Lagos,2025-02-09
+M5175,Grace Data Plug,Airtime & Data,Kwara,2024-06-07
+M5176,Zenith Data Plug 2,Airtime & Data,Abuja (FCT),2024-09-27
+M5177,Bright Supermarket 3,Groceries,Anambra,2025-06-07
+M5178,Jollof Power Vend,Utilities,Abuja (FCT),2025-08-09
+M5179,Jollof Phones 3,Electronics,Enugu,2024-02-26
+M5180,Delta Electronics,Electronics,Rivers,2025-03-15
+M5181,Bright Electronics 2,Electronics,Rivers,2025-10-31
+M5182,Naija Couture 2,Fashion,Delta,2024-05-27
+M5183,Delta Rides 2,Transport,Lagos,2024-03-15
+M5184,Zenith Gadgets,Electronics,Lagos,2024-04-28
+M5185,Bright Boutique,Fashion,Oyo,2024-06-15
+M5186,Grace Schools,Education,Delta,2024-06-02
+M5187,Royal Phones,Electronics,Ogun,2024-02-06
+M5188,Unity Cable Services,Utilities,Lagos,2025-01-26
+M5189,Royal Power Vend,Utilities,Kwara,2023-12-31
+M5190,Bright Rides 2,Transport,Oyo,2024-10-07
+M5191,Royal Buka,Restaurants,Kano,2025-07-19
+M5192,Bright Telecom Hub 2,Airtime & Data,Kaduna,2025-02-26
+M5193,Unity Clinic 2,Health,Lagos,2024-06-30
+M5194,Oasis Couture,Fashion,Enugu,2025-04-18
+M5195,Prime Data Plug,Airtime & Data,Ogun,2024-10-21
+M5196,Eko Recharge Point 2,Airtime & Data,Oyo,2024-06-17
+M5197,Naija Couture 3,Fashion,Oyo,2024-05-21
+M5198,Grace Provisions,Groceries,Anambra,2024-04-03
+M5199,Arewa Boutique,Fashion,Rivers,2025-01-31
+M5200,Bright Kitchen 2,Restaurants,Kano,2025-10-11
+M5201,Royal Clinic,Health,Anambra,2025-08-07
+M5202,Mama Recharge Point 3,Airtime & Data,Kano,2024-02-12
+M5203,Unity Provisions,Groceries,Abuja (FCT),2024-08-21
+M5204,Delta College,Education,Kaduna,2025-03-20
+M5205,Naija Stores,Groceries,Rivers,2024-11-09
+M5206,Unity Grills,Restaurants,Rivers,2024-10-01
+M5207,Unity Rides,Transport,Lagos,2024-02-13
+M5208,Delta Mart,Groceries,Lagos,2024-02-19
+M5209,Grace Diagnostics,Health,Kwara,2024-06-06
+M5210,Arewa Mart 2,Groceries,Lagos,2024-12-13
+M5211,Jollof Motors 4,Transport,Lagos,2025-03-22
+M5212,Mama Pharmacy,Health,Lagos,2025-05-14
+M5213,Unity Power Vend,Utilities,Kano,2024-06-24
+M5214,Jollof College,Education,Abuja (FCT),2023-12-01
+M5215,Zenith Buka,Restaurants,Rivers,2024-02-21
+M5216,Oasis Supermarket 3,Groceries,Kwara,2025-08-27
+M5217,Oasis Stores 2,Groceries,Ogun,2024-11-14
+M5218,Prime Water Board 2,Utilities,Kwara,2025-04-23
+M5219,Unity Stores,Groceries,Rivers,2025-10-05
+M5220,Bright Rides 3,Transport,Anambra,2024-03-20
+M5221,Mama Schools,Education,Lagos,2025-09-12
+M5222,Prime Grills,Restaurants,Lagos,2024-05-02
+M5223,Unity Phones,Electronics,Abuja (FCT),2024-07-03
+M5224,Zenith Gadgets 2,Electronics,Lagos,2024-05-05
+M5225,Naija Telecom Hub 2,Airtime & Data,Lagos,2025-09-11
+M5226,Eko Kitchen,Restaurants,Lagos,2024-04-01
+M5227,Jollof Power Vend 2,Utilities,Lagos,2024-07-19
+M5228,Oasis Boutique,Fashion,Lagos,2024-03-16
+M5229,Grace Boutique 2,Fashion,Lagos,2024-10-06
+M5230,Bright Supermarket 4,Groceries,Rivers,2025-06-12
+M5231,Delta Mart 2,Groceries,Abuja (FCT),2025-10-09
+M5232,Zenith Logistics,Transport,Lagos,2025-07-01
+M5233,Grace Academy,Education,Ogun,2024-01-17
+M5234,Unity Rides 2,Transport,Oyo,2025-03-07
+M5235,Royal Phones 2,Electronics,Lagos,2025-10-31
+M5236,Bright Supermarket 5,Groceries,Oyo,2024-10-05
+M5237,Grace Stores 3,Groceries,Lagos,2025-10-20
+M5238,Bright Mart,Groceries,Lagos,2024-08-05
+M5239,Oasis Academy,Education,Abuja (FCT),2025-02-14
+M5240,Arewa Electronics 2,Electronics,Delta,2023-11-21
+M5241,Zenith Provisions 2,Groceries,Lagos,2025-10-21
+M5242,Royal Eatery 2,Restaurants,Lagos,2025-07-10
+M5243,Delta Eatery,Restaurants,Kaduna,2024-07-18
+M5244,Grace Rides,Transport,Anambra,2025-03-09
+M5245,Grace Provisions 2,Groceries,Oyo,2024-10-30
+M5246,Eko Pharmacy,Health,Lagos,2025-06-11
+M5247,Prime Schools,Education,Lagos,2024-11-18
+M5248,Grace Fabrics,Fashion,Oyo,2024-06-27
+M5249,Prime Couture,Fashion,Lagos,2025-10-21
+M5250,Golden Couture,Fashion,Abuja (FCT),2024-04-07
+M5251,Prime Buka,Restaurants,Delta,2024-04-24
+M5252,Golden Telecom Hub 2,Airtime & Data,Kwara,2024-03-17
+M5253,Mama Academy,Education,Rivers,2025-10-18
+M5254,Jollof Buka,Restaurants,Oyo,2025-08-19
+M5255,Mama Provisions,Groceries,Delta,2024-09-29
+M5256,Unity Buka 2,Restaurants,Kwara,2025-01-13
+M5257,Prime Water Board 3,Utilities,Anambra,2025-09-09
+M5258,Zenith Mart,Groceries,Lagos,2025-07-12
+M5259,Eko Motors 2,Transport,Abuja (FCT),2025-10-02
+M5260,Eko Motors 3,Transport,Lagos,2024-01-30
+M5261,Golden Kitchen,Restaurants,Lagos,2024-08-21
+M5262,Unity Mart,Groceries,Ogun,2024-01-25
+M5263,Oasis Rides,Transport,Lagos,2024-01-22
+M5264,Royal Grills,Restaurants,Abuja (FCT),2025-01-31
+M5265,Arewa Logistics 2,Transport,Lagos,2024-02-24
+M5266,Jollof Stores 3,Groceries,Lagos,2024-11-08
+M5267,Eko Supermarket,Groceries,Enugu,2024-12-26
+M5268,Bright Buka 2,Restaurants,Lagos,2024-11-21
+M5269,Bright Water Board,Utilities,Rivers,2025-05-14
+M5270,Mama Stores,Groceries,Edo,2024-08-05
+M5271,Grace Phones,Electronics,Lagos,2024-08-06
+M5272,Mama Eatery 2,Restaurants,Ogun,2024-02-20
+M5273,Bright Provisions,Groceries,Lagos,2024-07-26
+M5274,Jollof Mart,Groceries,Lagos,2024-04-02
+M5275,Unity Gadgets 2,Electronics,Kaduna,2024-07-14
+M5276,Golden Academy,Education,Oyo,2024-01-14
+M5277,Jollof Recharge Point,Airtime & Data,Kaduna,2025-01-26
+M5278,Jollof Schools,Education,Kano,2025-05-08
+M5279,Jollof Electronics 3,Electronics,Lagos,2024-04-14
+M5280,Eko Eatery,Restaurants,Abuja (FCT),2025-08-04
+M5281,Arewa Rides,Transport,Oyo,2024-12-21
+M5282,Naija Motors 2,Transport,Enugu,2024-02-23
+M5283,Bright Phones,Electronics,Enugu,2025-10-26
+M5284,Bright Provisions 2,Groceries,Ogun,2024-04-12
+M5285,Arewa Kitchen 3,Restaurants,Kwara,2025-08-05
+M5286,Delta Power Vend 2,Utilities,Lagos,2024-08-27
+M5287,Arewa Diagnostics 2,Health,Oyo,2024-04-02
+M5288,Golden Eatery,Restaurants,Kano,2024-10-26
+M5289,Golden Phones,Electronics,Kano,2023-12-07
+M5290,Unity Eatery 2,Restaurants,Anambra,2024-07-16
+M5291,Royal Gadgets 2,Electronics,Enugu,2024-05-29
+M5292,Grace Power Vend 2,Utilities,Lagos,2024-03-19
+M5293,Golden Logistics 2,Transport,Rivers,2024-06-15
+M5294,Grace Power Vend 3,Utilities,Enugu,2024-07-08
+M5295,Delta Cable Services,Utilities,Lagos,2025-05-29
+M5296,Arewa Eatery,Restaurants,Anambra,2024-11-27
+M5297,Zenith Boutique,Fashion,Lagos,2024-11-17
+M5298,Unity Power Vend 2,Utilities,Lagos,2025-10-09
+M5299,Eko Supermarket 2,Groceries,Delta,2025-06-13
+M5300,Bright Logistics 3,Transport,Lagos,2025-05-06
+M5301,Grace Gadgets,Electronics,Delta,2025-02-24
+M5302,Zenith Phones 3,Electronics,Oyo,2024-08-28
+M5303,Golden Stores 2,Groceries,Edo,2024-05-20
+M5304,Mama Couture,Fashion,Lagos,2024-08-01
+M5305,Prime Electronics,Electronics,Lagos,2025-09-01
+M5306,Unity Kitchen 2,Restaurants,Lagos,2024-10-26
+M5307,Mama Motors 2,Transport,Lagos,2025-04-09
+M5308,Royal Rides 2,Transport,Kano,2024-02-03
+M5309,Jollof Eatery,Restaurants,Lagos,2024-04-18
+M5310,Zenith Supermarket,Groceries,Abuja (FCT),2024-10-06
+M5311,Naija Stores 2,Groceries,Delta,2024-02-15
+M5312,Unity Stores 2,Groceries,Lagos,2025-10-25
+M5313,Eko Recharge Point 3,Airtime & Data,Kaduna,2025-04-02
+M5314,Unity Gadgets 3,Electronics,Abuja (FCT),2024-11-08
+M5315,Jollof Recharge Point 2,Airtime & Data,Lagos,2025-06-17
+M5316,Royal Kitchen,Restaurants,Lagos,2025-07-21
+M5317,Arewa Cable Services 2,Utilities,Rivers,2024-01-27
+M5318,Prime Mart,Groceries,Ogun,2024-07-22
+M5319,Royal Recharge Point,Airtime & Data,Kwara,2025-03-28
+M5320,Golden Phones 2,Electronics,Lagos,2024-10-05
+M5321,Eko Mart,Groceries,Edo,2025-09-18
+M5322,Bright Kitchen 3,Restaurants,Anambra,2024-01-03
+M5323,Royal Rides 3,Transport,Abuja (FCT),2025-06-14
+M5324,Golden Telecom Hub 3,Airtime & Data,Edo,2024-05-11
+M5325,Zenith Motors,Transport,Lagos,2024-04-14
+M5326,Zenith Power Vend 2,Utilities,Lagos,2024-01-03
+M5327,Prime Couture 2,Fashion,Abuja (FCT),2024-05-14
+M5328,Grace Logistics,Transport,Edo,2024-07-14
+M5329,Eko Cable Services 2,Utilities,Oyo,2024-01-19
+M5330,Arewa Schools,Education,Edo,2025-01-05
+M5331,Zenith Logistics 2,Transport,Oyo,2025-10-29
+M5332,Zenith Mart 2,Groceries,Abuja (FCT),2025-08-14
+M5333,Unity Clinic 3,Health,Lagos,2025-10-10
+M5334,Prime Grills 2,Restaurants,Lagos,2024-07-02
+M5335,Eko Telecom Hub,Airtime & Data,Lagos,2024-01-29
+M5336,Naija Rides,Transport,Lagos,2025-01-10
+M5337,Zenith Boutique 2,Fashion,Edo,2024-11-17
+M5338,Grace Provisions 3,Groceries,Lagos,2023-12-29
+M5339,Golden Stores 3,Groceries,Lagos,2024-11-10
+M5340,Mama Telecom Hub 2,Airtime & Data,Lagos,2025-07-11
+M5341,Eko Couture,Fashion,Kano,2024-07-30
+M5342,Jollof Kitchen 2,Restaurants,Lagos,2024-05-05
+M5343,Arewa Rides 2,Transport,Lagos,2024-08-05
+M5344,Jollof Water Board,Utilities,Kaduna,2024-06-09
+M5345,Zenith Buka 2,Restaurants,Kano,2024-05-02
+M5346,Bright Diagnostics,Health,Lagos,2024-01-18
+M5347,Naija Electronics 3,Electronics,Abuja (FCT),2024-08-28
+M5348,Jollof Couture,Fashion,Anambra,2023-11-25
+M5349,Bright Clinic 2,Health,Lagos,2024-07-26
+M5350,Eko Electronics,Electronics,Enugu,2025-07-06
+M5351,Naija Water Board,Utilities,Kaduna,2024-05-19
+M5352,Bright Phones 2,Electronics,Abuja (FCT),2024-07-21
+M5353,Zenith Gadgets 3,Electronics,Ogun,2023-12-16
+M5354,Arewa Boutique 2,Fashion,Kano,2024-09-21
+M5355,Golden Schools,Education,Abuja (FCT),2025-05-22
+M5356,Royal Power Vend 2,Utilities,Anambra,2025-10-30
+M5357,Unity Logistics,Transport,Kaduna,2024-11-05
+M5358,Jollof Supermarket,Groceries,Lagos,2024-09-29
+M5359,Oasis Mart 2,Groceries,Lagos,2024-01-03
+M5360,Golden Provisions 3,Groceries,Kano,2025-05-31
+M5361,Golden Buka,Restaurants,Lagos,2025-07-05
+M5362,Golden Stores 4,Groceries,Lagos,2023-12-19
+M5363,Prime Diagnostics,Health,Abuja (FCT),2025-02-02
+M5364,Golden Provisions 4,Groceries,Lagos,2025-05-01
+M5365,Golden Phones 3,Electronics,Abuja (FCT),2024-12-09
+M5366,Zenith Couture 2,Fashion,Abuja (FCT),2025-01-24
+M5367,Grace Electronics 2,Electronics,Kano,2023-12-06
+M5368,Grace Water Board,Utilities,Edo,2024-02-02
+M5369,Jollof Supermarket 2,Groceries,Ogun,2023-12-03
+M5370,Zenith Supermarket 2,Groceries,Ogun,2025-10-25
+M5371,Naija Electronics 4,Electronics,Abuja (FCT),2025-06-25
+M5372,Naija Phones 2,Electronics,Lagos,2025-01-21
+M5373,Zenith Boutique 3,Fashion,Rivers,2024-02-13
+M5374,Arewa Phones,Electronics,Enugu,2024-03-10
+M5375,Prime Water Board 4,Utilities,Lagos,2025-06-06
+M5376,Jollof Clinic,Health,Oyo,2024-06-11
+M5377,Golden Fabrics 2,Fashion,Anambra,2025-01-13
+M5378,Delta Mart 3,Groceries,Lagos,2025-08-08
+M5379,Mama Buka,Restaurants,Abuja (FCT),2024-06-14
+M5380,Naija College,Education,Enugu,2025-06-25
+M5381,Jollof Motors 5,Transport,Lagos,2024-09-29
+M5382,Jollof Telecom Hub,Airtime & Data,Rivers,2025-08-02
+M5383,Naija Logistics 2,Transport,Abuja (FCT),2024-03-27
+M5384,Mama Water Board,Utilities,Rivers,2024-10-27
+M5385,Naija Kitchen,Restaurants,Rivers,2025-10-12
+M5386,Arewa Buka 2,Restaurants,Kwara,2025-10-20
+M5387,Eko Motors 4,Transport,Ogun,2025-04-05
+M5388,Prime Supermarket,Groceries,Abuja (FCT),2024-09-30
+M5389,Zenith Buka 3,Restaurants,Oyo,2024-12-01
+M5390,Naija Couture 4,Fashion,Lagos,2024-01-14
+M5391,Naija Cable Services,Utilities,Ogun,2024-09-13
+M5392,Naija Kitchen 2,Restaurants,Rivers,2025-03-21
+M5393,Unity Grills 2,Restaurants,Kano,2024-07-31
+M5394,Mama Gadgets,Electronics,Enugu,2025-10-21
+M5395,Delta Telecom Hub,Airtime & Data,Lagos,2024-05-05
+M5396,Naija Buka 2,Restaurants,Lagos,2025-09-25
+M5397,Jollof Power Vend 3,Utilities,Kano,2025-07-05
+M5398,Arewa Motors,Transport,Delta,2025-07-15
+M5399,Oasis Power Vend,Utilities,Kwara,2023-11-22

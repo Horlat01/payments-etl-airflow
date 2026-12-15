@@ -1,0 +1,83 @@
+# Local Airflow stack: Postgres (Airflow metadata + warehouse), scheduler, webserver.
+#   docker compose up airflow-init   # first time only
+#   docker compose up -d
+#   open http://localhost:8080  (user/pass from .env, default airflow/airflow)
+x-airflow-common: &airflow-common
+  build:
+    context: .
+    dockerfile: docker/Dockerfile
+  env_file: .env
+  environment:
+    AIRFLOW__CORE__EXECUTOR: LocalExecutor
+    AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@postgres/airflow
+    AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/project/dags
+    AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+    AIRFLOW__CORE__DEFAULT_TIMEZONE: Africa/Lagos
+    AIRFLOW__WEBSERVER__DEFAULT_UI_TIMEZONE: Africa/Lagos
+    AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "true"
+    PROJECT_ROOT: /opt/airflow/project
+    DATA_DIR: /opt/airflow/project/data
+    LOG_DIR: /opt/airflow/project/logs
+    # warehouse connection for psql (libpq env vars)
+    PGHOST: postgres
+    PGPORT: "5432"
+    PGUSER: etl
+    PGPASSWORD: etl
+    PGDATABASE: warehouse
+  volumes:
+    - ./:/opt/airflow/project
+    - airflow-logs:/opt/airflow/logs
+  user: "${AIRFLOW_UID:-50000}:0"
+  depends_on:
+    postgres:
+      condition: service_healthy
+
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: airflow
+      POSTGRES_PASSWORD: airflow
+      POSTGRES_DB: airflow
+    volumes:
+      - pg-data:/var/lib/postgresql/data
+      - ./docker/init-warehouse-db.sql:/docker-entrypoint-initdb.d/01-warehouse.sql:ro
+    ports:
+      - "5432:5432"     # connect DBeaver / Power BI to the warehouse at localhost:5432
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "airflow"]
+      interval: 5s
+      retries: 10
+
+  airflow-init:
+    <<: *airflow-common
+    entrypoint: /bin/bash
+    command:
+      - -c
+      - |
+        airflow db migrate &&
+        airflow users create --role Admin --username "$${_AIRFLOW_WWW_USER_USERNAME:-airflow}" \
+          --password "$${_AIRFLOW_WWW_USER_PASSWORD:-airflow}" \
+          --firstname Data --lastname Engineer --email admin@example.com || true &&
+        bash /opt/airflow/project/scripts/init_warehouse.sh
+    restart: "no"
+
+  airflow-webserver:
+    <<: *airflow-common
+    command: webserver
+    ports:
+      - "8080:8080"
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "http://localhost:8080/health"]
+      interval: 30s
+      retries: 5
+    restart: always
+
+  airflow-scheduler:
+    <<: *airflow-common
+    command: scheduler
+    restart: always
+
+volumes:
+  pg-data:
+  airflow-logs:

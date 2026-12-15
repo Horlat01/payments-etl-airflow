@@ -1,0 +1,9 @@
+.env
+__pycache__/
+.pytest_cache/
+logs/
+data/landing/
+data/raw/
+data/processed/
+data/rejects/
+*.pyc

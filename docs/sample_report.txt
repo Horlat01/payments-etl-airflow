@@ -1,0 +1,34 @@
+
+=== Daily KPIs (last 3 days) ===
+  txn_date  | total_txns | success_pct |  tpv_ngn   | revenue_ngn | active_customers | high_risk_txns 
+------------+------------+-------------+------------+-------------+------------------+----------------
+ 2026-11-14 |       1341 |       94.56 | 22,638,900 | 61,303      |             1195 |              4
+ 2026-11-13 |       1453 |       94.56 | 23,213,260 | 66,410      |             1279 |              4
+ 2026-11-12 |       1554 |       94.72 | 23,709,490 | 64,716      |             1344 |              4
+(3 rows)
+
+=== Channel failure rate (whole period) ===
+ channel | txns  | failure_pct 
+---------+-------+-------------
+ USSD    | 13855 |        8.29
+ POS     | 14065 |        4.43
+ Web     |  4287 |        3.94
+ App     | 35096 |        2.55
+(4 rows)
+
+=== Fraud alerts by rule ===
+       rule_name        | alerts | value_ngn  
+------------------------+--------+------------
+ velocity               |    225 | 3,746,170
+ high_risk_score        |    178 | 12,165,040
+ new_account_big_ticket |     70 | 11,052,390
+(3 rows)
+
+=== Pipeline audit (last 3 runs) ===
+     ds     | step | status  | rows_in | rows_valid | rows_rejected | reject_pct |                                         reject_reasons                                          
+------------+------+---------+---------+------------+---------------+------------+-------------------------------------------------------------------------------------------------
+ 2026-11-13 | load | success |    1482 |       1455 |            13 |       0.89 | {"bad_timestamp": 2, "unknown_customer": 2, "missing_customer_id": 5, "non_positive_amount": 4}
+ 2026-11-14 | load | success |    1379 |       1353 |            13 |       0.95 | {"bad_timestamp": 2, "unknown_customer": 2, "missing_customer_id": 5, "non_positive_amount": 4}
+ 2026-11-14 | load | success |    1379 |       1353 |            13 |       0.95 | {"bad_timestamp": 2, "unknown_customer": 2, "missing_customer_id": 5, "non_positive_amount": 4}
+(3 rows)
+

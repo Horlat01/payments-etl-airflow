@@ -1,0 +1,23 @@
+# CI: unit tests + full pipeline run against a real Postgres service container.
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env: { POSTGRES_USER: etl, POSTGRES_PASSWORD: etl, POSTGRES_DB: warehouse }
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U etl" --health-interval 5s --health-retries 10
+    env: { PGHOST: localhost, PGPORT: 5432, PGUSER: etl, PGPASSWORD: etl, PGDATABASE: warehouse }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -r requirements-dev.txt
+      - run: python -m pytest -q tests
+      - name: End-to-end pipeline (3-day backfill)
+        run: INIT=1 bash scripts/run_pipeline.sh 2026-11-01 2026-11-03
+      - run: bash scripts/report.sh 3
