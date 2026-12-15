@@ -124,4 +124,4 @@ make report
 ```
 
 ---
-**Author:** _Abdullah Olatunji_ · [LinkedIn](https://linkedin.com/in/www.linkedin.com/in/abdullah-olatunji) · [Portfolio](https://horlat01.github.io)
+**Author:** _Abdullah Olatunji_ · [LinkedIn](https://www.linkedin.com/in/abdullah-olatunji) · [Portfolio](https://horlat01.github.io)
